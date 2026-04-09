@@ -3,46 +3,46 @@ import { motion } from "framer-motion";
 
 const zones = [
   {
-    "name": "Free Weights",
-    "desc": "Full dumbbell rack, barbells, and power racks for heavy compound lifts.",
+    "name": "Main Hall",
+    "desc": "Full-size snooker tables in a spacious, well-lit playing environment.",
     "img": "/photos/zone-1.jpg"
   },
   {
-    "name": "Machine Floor",
-    "desc": "Complete resistance machine lineup for targeted muscle work.",
+    "name": "VIP Room",
+    "desc": "Private table booking for serious sessions and group play.",
     "img": "/photos/zone-2.jpg"
   },
   {
-    "name": "Cardio Area",
-    "desc": "Treadmills, stationary bikes, and ellipticals for conditioning.",
+    "name": "Practice Area",
+    "desc": "Dedicated practice tables for drilling breaks and positional play.",
     "img": "/photos/zone-3.jpg"
   },
   {
-    "name": "Functional Zone",
-    "desc": "Open-floor space for circuits, stretching, and mobility work.",
+    "name": "Lounge & Refreshments",
+    "desc": "Comfortable seating and refreshments between frames.",
     "img": "/photos/zone-4.jpg"
   }
 ];
 const programs = [
   {
     "num": "01",
-    "name": "Strength Training",
-    "desc": "Progressive overload plans for all experience levels."
+    "name": "Open Play",
+    "desc": "Walk in and book a table — hourly or half-hourly sessions."
   },
   {
     "num": "02",
-    "name": "Weight Loss",
-    "desc": "Structured cardio + nutrition guidance for real fat loss."
+    "name": "Coaching Sessions",
+    "desc": "One-on-one coaching to improve breaks, safety play, and positioning."
   },
   {
     "num": "03",
-    "name": "Personal Training",
-    "desc": "One-on-one sessions with a dedicated certified coach."
+    "name": "Club Tournaments",
+    "desc": "Regular in-house competitions — singles, doubles, and handicap formats."
   },
   {
     "num": "04",
-    "name": "Body Transformation",
-    "desc": "Complete recomposition programs — lose fat, build muscle."
+    "name": "Group Bookings",
+    "desc": "Private table reservations for groups, events, and corporate sessions."
   }
 ];
 
@@ -54,13 +54,13 @@ export default function Services() {
         <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }} className="flex flex-wrap items-end justify-between gap-6">
             <div>
-              <div className="text-accent-400 text-xs uppercase tracking-[0.3em] font-bold">— The Facility</div>
+              <div className="text-accent-400 text-xs uppercase tracking-[0.3em] font-bold">— The Tables</div>
               <h2 className="mt-4 display text-5xl lg:text-7xl text-chalk leading-[0.9]">
-                Every zone.<br /><span className="accent-gradient-text">Built to perform.</span>
+                Every table.<br /><span className="accent-gradient-text">Tournament ready.</span>
               </h2>
             </div>
             <p className="max-w-md text-chalk/70 text-lg leading-relaxed">
-              Full-floor setup with dedicated zones — so you're never waiting for equipment, even at peak hours.
+              Multiple full-size tables, maintained to professional standards — so your game is never limited by the venue.
             </p>
           </motion.div>
           <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -81,9 +81,9 @@ export default function Services() {
       <section className="relative py-28 bg-charcoal overflow-hidden">
         <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
-            <div className="text-accent-400 text-xs uppercase tracking-[0.3em] font-bold">— Programs</div>
+            <div className="text-accent-400 text-xs uppercase tracking-[0.3em] font-bold">— Sessions</div>
             <h2 className="mt-4 display text-5xl lg:text-7xl text-chalk max-w-3xl leading-[0.9]">
-              Pick your goal.<br /><span className="accent-gradient-text">We handle the rest.</span>
+              Pick your session.<br /><span className="accent-gradient-text">We set the table.</span>
             </h2>
           </motion.div>
           <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-0 border-t border-l border-smoke">

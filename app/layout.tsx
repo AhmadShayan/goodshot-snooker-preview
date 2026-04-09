@@ -6,12 +6,12 @@ const display = Bebas_Neue({ subsets: ["latin"], weight: ["400"], variable: "--f
 const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fitness-aura-preview.vercel.app"),
-  title: "Fitness Aura · Johar Town",
-  description: "Fitness Aura Gym in Johar Town, Lahore — rated 4.8★ by 34 members.",
+  metadataBase: new URL("https://goodshot-snooker-preview.vercel.app"),
+  title: "Goodshot Snooker Club · Allama Iqbal Town",
+  description: "Goodshot Snooker Club in Allama Iqbal Town, Lahore — 4.2★ rated by 139 players.",
   openGraph: {
-    title: "Fitness Aura · Johar Town",
-    description: "Johar Town, Lahore's top-rated fitness destination. 34 members strong.",
+    title: "Goodshot Snooker Club · Allama Iqbal Town",
+    description: "Allama Iqbal Town, Lahore — the most reviewed snooker club in the area. 139 players strong.",
     type: "website",
   },
 };

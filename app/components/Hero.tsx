@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
-import { Star, Flame, ChevronRight, Users } from "lucide-react";
+import { Star, MapPin, ChevronRight, Users } from "lucide-react";
 import { business } from "../data";
 
 export default function Hero() {
@@ -18,34 +18,34 @@ export default function Hero() {
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 min-h-screen flex flex-col justify-center pt-32 pb-20">
         <motion.div initial={{ opacity: 0, x: -20 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }} className="inline-flex items-center gap-3 w-fit">
           <div className="h-px w-12 bg-accent-500" />
-          <span className="text-accent-400 text-[10px] uppercase tracking-[0.35em] font-bold">Johar Town · 34 Members Strong</span>
+          <span className="text-accent-400 text-[10px] uppercase tracking-[0.35em] font-bold">Allama Iqbal Town · 139 Players</span>
         </motion.div>
 
         <motion.h1 initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.2 }} className="display mt-6 text-[4rem] sm:text-[6rem] lg:text-[8rem] text-chalk max-w-5xl leading-[0.85]">
-          Elevate your.<br /><span className="accent-gradient-text">aura.</span>
+          Every<br />shot<br /><span className="accent-gradient-text">counts.</span>
         </motion.h1>
 
         <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.5 }} className="mt-8 text-chalk/80 text-lg sm:text-xl max-w-xl leading-relaxed">
-          4.8-star rated gym in the heart of Johar Town — where 34 members have built their strongest selves. Your aura starts here.
+          4.2 stars. 139 verified players. Goodshot Snooker Club is the most reviewed snooker venue in Allama Iqbal Town — consistent tables, serious players, and a clubhouse worth coming back to.
         </motion.p>
 
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.7 }} className="mt-10 flex flex-wrap items-center gap-4">
           <a href="#contact" className="group inline-flex items-center gap-3 bg-accent-500 hover:bg-accent-400 text-dark px-8 py-5 font-bold uppercase tracking-[0.15em] text-sm transition skew-x-[-3deg] shadow-2xl shadow-accent-500/30">
             <span className="inline-flex items-center gap-3 skew-x-[3deg]">
-              <Flame size={18} />
-              Start Training
+              <MapPin size={18} />
+              Book a Table
               <ChevronRight size={18} className="group-hover:translate-x-1 transition" />
             </span>
           </a>
           <a href="#training" className="inline-flex items-center gap-2 border-2 border-accent-500/40 hover:border-accent-500 text-chalk px-8 py-5 font-bold uppercase tracking-[0.15em] text-sm transition">
-            See Programs
+            See Tables
           </a>
         </motion.div>
 
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 1 }} className="mt-16 grid grid-cols-3 gap-6 max-w-2xl border-t border-accent-500/20 pt-8">
           <Stat icon={<Star className="fill-accent-400 text-accent-400" size={18} />} value={`${business.rating}★`} label={`${business.reviewCount} reviews`} />
-          <Stat icon={<Users className="text-accent-400" size={18} />} value="34+" label="Active members" />
-          <Stat icon={<Flame className="text-accent-400" size={18} />} value="Johar" label="Johar Town" />
+          <Stat icon={<Users className="text-accent-400" size={18} />} value="139+" label="Active players" />
+          <Stat icon={<MapPin className="text-accent-400" size={18} />} value="Iqbal Town" label="Allama Iqbal Town" />
         </motion.div>
       </div>
     </section>
